@@ -59,3 +59,4 @@ Keep reported observations, proposed tests and hypothetical examples distinct.
 - Read [Teamwork](references/teamwork.md) for requests involving swarms, parallel work, shortcuts or handoffs.
 - Read [Feedback](references/feedback.md) for creative comparisons, speed claims or a vague quality target.
 - Read [Debugging](references/debugging.md) for broken features, misleading totals, recovery or a final handoff.
+- Read [Teaching](references/teaching.md) for guided practice, a complete workshop or assessment.
