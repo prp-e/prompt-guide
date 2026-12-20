@@ -20,3 +20,4 @@ If parallel execution is unavailable, perform the reviews in sequence and disclo
 
 > For this session, interpret “swarm” as a request for up to two independent reviews when supported and authorized.
 > Give both reviewers the same saved version of the map.
+> Ask one to locate blocked routes and the other to check whether signs can be read from each junction.
