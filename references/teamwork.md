@@ -23,3 +23,4 @@ If parallel execution is unavailable, perform the reviews in sequence and disclo
 > Ask one to locate blocked routes and the other to check whether signs can be read from each junction.
 > Ask each reviewer for a location, a way to repeat the issue and a visible observation.
 > Keep both reviews read-only and have one coordinator combine duplicates.
+> Stop after the combined report so I can choose the next change.
