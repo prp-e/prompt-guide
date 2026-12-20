@@ -49,3 +49,4 @@ Offer a technical term after the observable distinction makes sense.
 ## Preserve meaning across tools
 
 A nickname used in one conversation may have no meaning in a new assistant.
+When preparing a handoff, expand each nickname once and include the latest accepted decision.
