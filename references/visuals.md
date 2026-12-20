@@ -37,3 +37,4 @@ Specify which details to ignore so that clothing or background does not become a
 
 - Tap once and expect one complete roll.
 - Hold through two possible roll durations and expect one roll in total.
+- Release and press again after recovery and expect a second roll.
