@@ -57,3 +57,4 @@ Keep reported observations, proposed tests and hypothetical examples distinct.
 - Read [Spoken corrections](references/corrections.md) for conflicting instructions, fuzzy design words or Persian examples.
 - Read [Visual references](references/visuals.md) for screenshots, motion, audio or an interface that feels wrong.
 - Read [Teamwork](references/teamwork.md) for requests involving swarms, parallel work, shortcuts or handoffs.
+- Read [Feedback](references/feedback.md) for creative comparisons, speed claims or a vague quality target.
