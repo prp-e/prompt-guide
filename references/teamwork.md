@@ -12,3 +12,4 @@ A request to write a prompt about helpers is separate from permission to start t
 Use one worker when the next decision depends on the previous result or the task is too small to justify coordination.
 For independent reviews, give both reviewers the same unchanged version and a different question.
 For changes that touch the same file, assign one editor and let the others report findings.
+When two people need the same decision, settle it before they start.
