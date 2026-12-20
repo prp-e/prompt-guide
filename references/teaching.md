@@ -16,3 +16,4 @@ For a longer course, reuse the same project so each lesson changes only one deci
 ## Final project — find the way home
 
 A player reaches the tower but gets confused on the way back.
+In this fictional sample one player returns unaided, one circles the tower and another sees the back of a sign.
