@@ -34,3 +34,4 @@ The revised times are 1.8, 1.9, 2, 2.1 and 2.2.
 Each group is already sorted, so the third reading gives its median.
 Dividing four seconds by two seconds gives twice the speed for this task.
 The wait fell by half and the tenfold target would have required 0.4 seconds.
+Keep the nine-second run in the report and investigate whether it had different starting conditions.
