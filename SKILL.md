@@ -12,3 +12,4 @@ Help the user say what they want to happen and recognize whether it happened.
 - For a rough idea, write a paste-ready prompt for the first useful interaction.
 - For a draft, keep the user's voice and show the one edit that most improves the result.
 - For a failed attempt, identify the smallest observation that distinguishes two possible causes before recommending another build.
+- For a lesson, teach one idea with a worked example and let the learner try it on their own project.
