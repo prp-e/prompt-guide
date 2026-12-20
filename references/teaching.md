@@ -37,3 +37,4 @@ Three observations are too few to establish that every player will succeed.
 
 Give four points for each complete item, two for a partial item and zero for a missing item.
 - The problem includes an observation and a competing explanation.
+- The request identifies one change and the properties to preserve.
