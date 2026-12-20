@@ -57,3 +57,4 @@ A developer who memorized the route can prove traversal while leaving wayfinding
 > Build a rough playable map with a house, a tower and two distinct crossings.
 > Start me at the house and let me walk to the tower by one route and return by the other.
 > Use clear landmarks and postpone detailed buildings and combat.
+> Test both crossings in both directions and record where movement stops unexpectedly.
