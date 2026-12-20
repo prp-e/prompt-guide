@@ -82,3 +82,4 @@ This observation gives the assistant a useful clue about when the problem happen
 ## Read the lessons
 
 1. [Your first project](references/first-project.md) takes a large idea down to one working interaction.
+2. [Spoken corrections](references/corrections.md) explains how to change your mind without losing the useful parts.
