@@ -37,3 +37,4 @@ Two simultaneous reviewers would finish the longer branch in six minutes under i
 Adding two minutes for coordination gives eight minutes of elapsed time.
 A shorter wait can still use more total computation.
 If the helper budget is unknown, propose a bounded trial and avoid changing persistent settings.
+A request for maximum effort becomes more useful when translated into a quality target and a stopping point.
