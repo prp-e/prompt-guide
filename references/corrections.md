@@ -11,3 +11,5 @@ If several assistants are involved, name the recipient and the moment it should 
 ## Example — the car that only needs to show scale
 
 The speaker asks for detailed blueprints, changes their mind and says they just need to know whether the road is wide enough.
+
+> Stop collecting blueprints and leave paint choices for later.
