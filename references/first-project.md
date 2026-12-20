@@ -24,3 +24,4 @@ The smallest useful question is whether they can record and retrieve a title.
 Explain that sharing and recommendations belong to later rounds because they depend on having a list to work with.
 
 > Make a personal reading list I can try in a browser on this device.
+> Give me a title field, an Add button and a list below it.
