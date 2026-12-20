@@ -35,3 +35,4 @@ Suppose route review takes six minutes and sign review takes four minutes.
 One worker would take ten minutes if the tasks are performed consecutively.
 Two simultaneous reviewers would finish the longer branch in six minutes under ideal conditions.
 Adding two minutes for coordination gives eight minutes of elapsed time.
+A shorter wait can still use more total computation.
