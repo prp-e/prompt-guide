@@ -47,3 +47,4 @@ A faster run that removed shadows fails a requirement to preserve visual quality
 ## When a metric would mislead
 
 A working route can still confuse a new player.
+For a navigation question, note the first wrong turn and whether the player asked for directions.
