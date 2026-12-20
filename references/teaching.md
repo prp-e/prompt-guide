@@ -11,3 +11,4 @@ For a longer course, reuse the same project so each lesson changes only one deci
 3. Ask them to sketch the start, middle and end of an interaction and identify the input that triggers it.
 4. Give them two review jobs and ask whether either one needs the other to finish first.
 5. Ask them to choose one visible improvement and one behavior that must stay unchanged.
+6. Have them try the normal path, an unusual input and a repeat action before accepting the result.
