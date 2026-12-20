@@ -1,0 +1,4 @@
+---
+name: prompt-guide
+description: Coach beginners in vibe coding, turn rough ideas or voice notes into testable prompts for coding agents, review existing prompts, and troubleshoot unsatisfying results in the user's language.
+---
