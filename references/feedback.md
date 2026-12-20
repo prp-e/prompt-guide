@@ -43,3 +43,7 @@ A faster run that removed shadows fails a requirement to preserve visual quality
 > Record five comparable runs before and after on the same device with the same map and graphics settings.
 > Show the individual times, median, speed ratio and anything that changed visually.
 > If you cannot measure the result, give me a procedure I can run and leave the speedup unclaimed.
+
+## When a metric would mislead
+
+A working route can still confuse a new player.
