@@ -103,3 +103,4 @@ The scenarios and practice numbers here are teaching examples.
 
 - [ElevenLabs](https://elevenlabs.io/blog/xqc-elevenlabs-mcp) documents how xQc described narration, effects and music.
 - [XQC-SWARM](https://github.com/malonehedges/XQC-SWARM) offers an independent interpretation of his shorthand for coordinating coding agents.
+- [MindStudio](https://www.mindstudio.ai/blog/xqc-ai-vibe-coding-streamer) explores the broader game-building workflow.
