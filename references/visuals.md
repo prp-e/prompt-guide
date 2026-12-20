@@ -31,3 +31,4 @@ Specify which details to ignore so that clothing or background does not become a
 > Borrow the shoulder path and recovery timing from my motion reference.
 > A new press of Shift should trigger one roll in the current movement direction.
 > Holding Shift should not trigger another roll.
+> Restore normal movement after recovery and keep the existing character design.
