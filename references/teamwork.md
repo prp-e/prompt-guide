@@ -32,3 +32,4 @@ Test the route separately from the sign before choosing which part to change.
 ## Cost exercise
 
 Suppose route review takes six minutes and sign review takes four minutes.
+One worker would take ten minutes if the tasks are performed consecutively.
