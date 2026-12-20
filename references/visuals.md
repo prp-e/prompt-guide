@@ -48,3 +48,5 @@ Ask for numbered alternatives with comparable perceived loudness before integrat
 > Let me hear three wooden shield impacts against the same footsteps.
 > Give the first a dry knock, the second a hollow body and the third a heavier low end.
 > Keep the beginning of option two and shorten its tail until the next footstep is audible.
+
+If sound generation is unavailable, return a description for a sound designer and a listening test.
