@@ -29,3 +29,4 @@ Identify the starting stance, the lowest shoulder position and the return to sta
 Specify which details to ignore so that clothing or background does not become an accidental requirement.
 
 > Borrow the shoulder path and recovery timing from my motion reference.
+> A new press of Shift should trigger one roll in the current movement direction.
