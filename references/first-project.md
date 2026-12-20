@@ -25,3 +25,4 @@ Explain that sharing and recommendations belong to later rounds because they dep
 
 > Make a personal reading list I can try in a browser on this device.
 > Give me a title field, an Add button and a list below it.
+> When I enter The Little Prince and press Add, show the title exactly once and clear the field.
