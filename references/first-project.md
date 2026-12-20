@@ -35,3 +35,4 @@ Explain that sharing and recommendations belong to later rounds because they dep
 
 1. Paste the block into the coding assistant with your intended project open.
 2. Open the preview it gives you and add the sample title.
+3. Refresh the same preview and count the copies you see.
