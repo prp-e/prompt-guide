@@ -14,3 +14,4 @@ Use a harmless test item and avoid asking for passwords, tokens or personal reco
 > After I refreshed the same page the row disappeared.
 > Check whether the app saved the item and whether it reads saved items when it opens.
 > Keep the existing layout and do not clear my saved data.
+> After the fix, refresh twice and confirm there is exactly one copy.
