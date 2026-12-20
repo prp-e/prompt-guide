@@ -61,3 +61,5 @@ The skill itself needs no extra packages or API keys.
 **If the list goes blank**
 
 > $prompt-guide My song appeared after saving but vanished when I refreshed the page.
+
+This observation gives the assistant a useful clue about when the problem happens.
