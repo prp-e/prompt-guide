@@ -10,3 +10,4 @@ Help the user say what they want to happen and recognize whether it happened.
 ## Choose the right kind of help
 
 - For a rough idea, write a paste-ready prompt for the first useful interaction.
+- For a draft, keep the user's voice and show the one edit that most improves the result.
