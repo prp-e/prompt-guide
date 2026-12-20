@@ -26,3 +26,7 @@ A good separating question is whether a still screenshot also feels heavy.
 For a visual complaint, compare two versions with the same text and only the spacing changed.
 For a response complaint, locate the delay between the click and the first visible reaction.
 Offer a technical term after the observable distinction makes sense.
+
+### Reusable translator
+
+> Rewrite my description in plain language before suggesting a technical term.
