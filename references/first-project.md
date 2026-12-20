@@ -28,3 +28,4 @@ Explain that sharing and recommendations belong to later rounds because they dep
 > When I enter The Little Prince and press Add, show the title exactly once and clear the field.
 > Ignore an empty title and tell me what to type.
 > Keep the list after I refresh in this browser.
+> Leave accounts, recommendations and sharing for a later round.
