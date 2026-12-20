@@ -13,3 +13,4 @@ Use one worker when the next decision depends on the previous result or the task
 For independent reviews, give both reviewers the same unchanged version and a different question.
 For changes that touch the same file, assign one editor and let the others report findings.
 When two people need the same decision, settle it before they start.
+For separate components, agree on what each will send or receive and who will run the combined result.
