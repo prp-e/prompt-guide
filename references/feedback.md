@@ -22,3 +22,4 @@ When feedback conflicts, report the tradeoff and propose a narrow next compariso
 
 A tenfold target can motivate exploration without providing evidence that the result is ten times faster.
 Specify the same starting event and finish event in both versions.
+For a map, time the interval from pressing Play until the character responds to movement.
