@@ -28,3 +28,8 @@ If it does not appear, restart Codex and check the [official skills documentatio
 ### With Git
 
 If you use macOS or Linux and have Git installed, run these commands in a terminal.
+
+```sh
+mkdir -p "$HOME/.agents/skills"
+git clone https://github.com/prp-e/prompt-guide.git "$HOME/.agents/skills/prompt-guide"
+```
