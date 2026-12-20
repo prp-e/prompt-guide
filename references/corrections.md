@@ -31,3 +31,4 @@ Offer a technical term after the observable distinction makes sense.
 
 > Rewrite my description in plain language before suggesting a technical term.
 > Give two plausible interpretations and one visible difference that would distinguish them.
+> Ask which version matches what I see if choosing the wrong one would change the work.
