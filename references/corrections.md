@@ -24,3 +24,4 @@ The useful correction names what survives the change of mind.
 When someone says a screen feels heavy, first find out whether they mean slow response or crowded appearance.
 A good separating question is whether a still screenshot also feels heavy.
 For a visual complaint, compare two versions with the same text and only the spacing changed.
+For a response complaint, locate the delay between the click and the first visible reaction.
