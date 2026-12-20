@@ -39,3 +39,4 @@ Skip the interview if a reasonable first step is already clear.
 Keep the user's full goal visible when proposing a smaller first round.
 If they explicitly requested a complete deliverable, use milestones to organize the work without dropping any requirements.
 Use numbers only when supplied, derived or clearly marked as illustrative choices.
+Choose technical tools for the actual environment and avoid silently adding accounts, paid services or infrastructure.
