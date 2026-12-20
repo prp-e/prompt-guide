@@ -15,3 +15,5 @@ Use a harmless test item and avoid asking for passwords, tokens or personal reco
 > Check whether the app saved the item and whether it reads saved items when it opens.
 > Keep the existing layout and do not clear my saved data.
 > After the fix, refresh twice and confirm there is exactly one copy.
+
+If the saved record exists but the row is missing, investigate how the display is rebuilt.
