@@ -47,3 +47,4 @@ Explain Git as a tool that records named checkpoints of files and GitHub as a pl
 Saving a checkpoint locally and publishing it are separate actions.
 Before suggesting a rollback, distinguish the assistant's edits from unrelated work the user wants to keep.
 Prefer a narrow reversible fix and describe the scope of any proposed restoration.
+Do not treat a casual request to “do the Git thing” as permission to discard changes or publish a repository.
