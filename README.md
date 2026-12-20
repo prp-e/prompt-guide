@@ -51,3 +51,7 @@ The skill itself needs no extra packages or API keys.
 > Keep the list when I refresh the page in this browser.
 > Leave streaming, accounts and cover art for later.
 > Tell me how to open the result and which checks you ran.
+
+**Try it yourself**
+
+1. Open the preview and save a song called Night Walk.
