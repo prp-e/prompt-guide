@@ -48,3 +48,4 @@ Resolve known details instead of leaving blanks unless the user specifically wan
 For beginners, follow the block with where to paste it, how to try the result and what to send back if it fails.
 For prompt-only requests, omit the teaching notes.
 For reviews, connect the suggested change to a concrete failure it prevents.
+When the tool cannot run the project, say which checks remain manual and give expected observations.
