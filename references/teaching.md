@@ -49,3 +49,4 @@ Explain the most important missing detail and invite one revision before assigni
 For a digital library, replace the trip with finding one known title and trying one missing title.
 For a checkout exercise, replace the chip balance with the amount paid and compare it with the savings shown on a fictional receipt.
 For a music app, replace the landmark with an audible cue that must remain clear when a second sound plays.
+Keep the learner's own domain when they already have a project.
