@@ -15,3 +15,7 @@ For changes that touch the same file, assign one editor and let the others repor
 When two people need the same decision, settle it before they start.
 For separate components, agree on what each will send or receive and who will run the combined result.
 If parallel execution is unavailable, perform the reviews in sequence and disclose the actual method.
+
+## Example — two reviewers and one map
+
+> For this session, interpret “swarm” as a request for up to two independent reviews when supported and authorized.
