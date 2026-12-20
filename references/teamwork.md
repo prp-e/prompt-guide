@@ -28,3 +28,7 @@ If parallel execution is unavailable, perform the reviews in sequence and disclo
 The two reports may describe one obstacle from different perspectives.
 For example, a player who cannot see the sign might describe an open path as a dead end.
 Test the route separately from the sign before choosing which part to change.
+
+## Cost exercise
+
+Suppose route review takes six minutes and sign review takes four minutes.
