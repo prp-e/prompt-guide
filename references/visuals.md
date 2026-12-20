@@ -20,3 +20,4 @@ Use timestamps only if the user provided them or identify them as an example.
 > Open it, close it and open it again to check that the second run starts cleanly.
 
 If only images are supported, number the frames and annotate which way the edge moved between them.
+A static mockup is still useful for specifying the destination.
