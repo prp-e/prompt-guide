@@ -53,3 +53,4 @@ Do not treat a casual request to “do the Git thing” as permission to discard
 
 Report what changed in terms of visible behavior.
 Give the exact starting screen, action and expected result of the shortest useful test.
+Separate checks actually run from checks still waiting for the user's environment.
