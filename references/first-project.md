@@ -11,3 +11,4 @@ Explain only the terms needed for the next action.
 ## Find a starting point
 
 If the user says they have no idea where to begin, ask what they would click first if the finished product were already open.
+If they struggle to answer, offer a choice drawn from their idea, such as saving a recipe or finding one already saved.
