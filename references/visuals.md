@@ -15,3 +15,4 @@ Ask for the instant before opening, the farthest point of travel and the final p
 Use timestamps only if the user provided them or identify them as an example.
 
 > In my current recording the panel passes its destination at 0.8 seconds and snaps back at 1 second.
+> Keep its width, final position and total opening time unchanged.
