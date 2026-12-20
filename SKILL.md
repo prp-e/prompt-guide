@@ -49,3 +49,4 @@ For beginners, follow the block with where to paste it, how to try the result an
 For prompt-only requests, omit the teaching notes.
 For reviews, connect the suggested change to a concrete failure it prevents.
 When the tool cannot run the project, say which checks remain manual and give expected observations.
+Keep reported observations, proposed tests and hypothetical examples distinct.
