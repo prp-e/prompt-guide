@@ -6,3 +6,4 @@ Use a screenshot for layout, a short recording for timing and a sequence of acti
 Label the current behavior and the desired reference separately.
 Ask the user to crop private notifications, account details and irrelevant faces before sharing a recording.
 If a referenced attachment is missing, offer a draft based on the description and name the detail that still needs the file.
+Never invent observations about unseen frames.
