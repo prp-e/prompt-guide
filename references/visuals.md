@@ -46,3 +46,4 @@ Record the event that the sound accompanies and the event that follows it.
 Ask for numbered alternatives with comparable perceived loudness before integrating any one of them.
 
 > Let me hear three wooden shield impacts against the same footsteps.
+> Give the first a dry knock, the second a hollow body and the third a heavier low end.
