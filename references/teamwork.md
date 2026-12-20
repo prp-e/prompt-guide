@@ -22,3 +22,4 @@ If parallel execution is unavailable, perform the reviews in sequence and disclo
 > Give both reviewers the same saved version of the map.
 > Ask one to locate blocked routes and the other to check whether signs can be read from each junction.
 > Ask each reviewer for a location, a way to repeat the issue and a visible observation.
+> Keep both reviews read-only and have one coordinator combine duplicates.
