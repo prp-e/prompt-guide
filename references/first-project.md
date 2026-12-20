@@ -30,3 +30,7 @@ Explain that sharing and recommendations belong to later rounds because they dep
 > Keep the list after I refresh in this browser.
 > Leave accounts, recommendations and sharing for a later round.
 > Tell me how to open the result and which checks you ran.
+
+### First run
+
+1. Paste the block into the coding assistant with your intended project open.
