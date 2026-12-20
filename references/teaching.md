@@ -3,3 +3,7 @@
 Start with a task the learner can recognize and ask them to predict what should happen before explaining terminology.
 Let a learner who wants a finished prompt skip the exercise.
 For a longer course, reuse the same project so each lesson changes only one decision.
+
+## Six short lessons
+
+1. Ask the learner to replace “make a great map” with a trip a player can complete.
