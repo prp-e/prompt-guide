@@ -42,3 +42,4 @@ A request for maximum effort becomes more useful when translated into a quality 
 ## Handoff after a change of assistant
 
 > Continue from the tested version where both bridges work and only the return sign is hard to read.
+> Leave movement speed and bridge positions unchanged.
