@@ -27,3 +27,4 @@ Have the learner write the prompt and choose a success criterion before revealin
 > Capture the view from the exit and check the reverse approach too.
 
 One possible explanation is that the sign faces away from the player.
+Another is that the words are too small to read.
