@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prompt Guide"
+  short_description: "Turn everyday ideas into testable coding prompts"
+  default_prompt: "Use $prompt-guide to turn my rough idea into a first coding prompt and show me how to check the result."
