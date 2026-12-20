@@ -87,3 +87,4 @@ This observation gives the assistant a useful clue about when the problem happen
 4. [Teamwork](references/teamwork.md) explains when several assistants help and when one is faster.
 5. [Feedback](references/feedback.md) turns subjective reactions and ambitious goals into fair comparisons.
 6. [Debugging](references/debugging.md) follows a mistake from the visible symptom to a repeatable check.
+7. [Teaching workshop](references/teaching.md) includes a final project, a sample solution and a twenty-point assessment.
