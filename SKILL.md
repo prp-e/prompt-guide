@@ -40,3 +40,7 @@ Keep the user's full goal visible when proposing a smaller first round.
 If they explicitly requested a complete deliverable, use milestones to organize the work without dropping any requirements.
 Use numbers only when supplied, derived or clearly marked as illustrative choices.
 Choose technical tools for the actual environment and avoid silently adding accounts, paid services or infrastructure.
+
+## Return a usable answer
+
+Put the prompt together in one copyable block addressed to the receiving assistant.
