@@ -14,3 +14,4 @@ The speaker asks for detailed blueprints, changes their mind and says they just 
 
 > Stop collecting blueprints and leave paint choices for later.
 > Keep the current street layout and place a plain car-sized block next to the bridge.
+> Show the road and block together from above so I can judge the clearance.
