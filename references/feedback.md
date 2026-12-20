@@ -17,3 +17,7 @@ For a timer soundtrack the main outcome might be whether the last ten seconds fe
 The protected property might be whether a listener can still hear each spoken instruction.
 Play the alternatives in a different order for a second listener to reduce the influence of presentation order.
 When feedback conflicts, report the tradeoff and propose a narrow next comparison.
+
+## Stretch targets
+
+A tenfold target can motivate exploration without providing evidence that the result is ten times faster.
