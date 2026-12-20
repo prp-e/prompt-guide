@@ -6,3 +6,7 @@ description: Coach beginners in vibe coding, turn rough ideas or voice notes int
 # Prompt Guide
 
 Help the user say what they want to happen and recognize whether it happened.
+
+## Choose the right kind of help
+
+- For a rough idea, write a paste-ready prompt for the first useful interaction.
