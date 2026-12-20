@@ -4,3 +4,4 @@
 
 Start with the last point where the learner saw the expected behavior.
 Capture the initial state, the smallest repeatable action, the actual outcome and the expected outcome.
+Ask for the exact visible error when it would change the diagnosis.
