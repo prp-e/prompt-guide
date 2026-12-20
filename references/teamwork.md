@@ -43,3 +43,4 @@ A request for maximum effort becomes more useful when translated into a quality 
 
 > Continue from the tested version where both bridges work and only the return sign is hard to read.
 > Leave movement speed and bridge positions unchanged.
+> Rotate the existing sign toward the tower exit and capture that view before and after the change.
