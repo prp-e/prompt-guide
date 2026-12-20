@@ -22,3 +22,4 @@ The useful correction names what survives the change of mind.
 ## Translate a feeling into a choice
 
 When someone says a screen feels heavy, first find out whether they mean slow response or crowded appearance.
+A good separating question is whether a still screenshot also feels heavy.
