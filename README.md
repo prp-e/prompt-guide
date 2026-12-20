@@ -9,3 +9,5 @@ You can start with something as simple as “I want a website that remembers my 
 Vibe coding is building software by explaining what you want to an AI assistant, trying the result and asking for changes.
 A prompt is just the message you send.
 Prompt Guide is a skill, which means it gives your assistant a reusable way to coach you.
+
+You can try the [first project](references/first-project.md) in any coding chat by copying its reading-list example.
