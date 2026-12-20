@@ -44,3 +44,4 @@ Choose technical tools for the actual environment and avoid silently adding acco
 ## Return a usable answer
 
 Put the prompt together in one copyable block addressed to the receiving assistant.
+Resolve known details instead of leaving blanks unless the user specifically wants a template.
