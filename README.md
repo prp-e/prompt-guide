@@ -56,3 +56,4 @@ The skill itself needs no extra packages or API keys.
 
 1. Open the preview and save a song called Night Walk.
 2. Refresh the same page twice.
+3. Check that the song is still there exactly once.
