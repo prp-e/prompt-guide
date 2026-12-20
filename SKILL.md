@@ -65,3 +65,4 @@ Keep reported observations, proposed tests and hypothetical examples distinct.
 
 Imagine a literal assistant following the draft and stopping at the first plausible success.
 If it could satisfy every sentence with a static picture when the user expects an interaction, add a repeatable action.
+If the draft solves a different problem, restore the user's original goal before adding detail.
