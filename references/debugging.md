@@ -32,3 +32,4 @@ These examples exclude special payouts, splits and doubled stakes.
 
 > Reproduce an ordinary win, a loss and a tie from separate starting balances of 100 play chips with a stake of 10.
 > Compare each final balance with the net change shown to the player.
+> If the balance is 110 and the message says a profit of 20, inspect which value the message uses before changing the payout.
