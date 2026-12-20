@@ -36,3 +36,4 @@ Specify which details to ignore so that clothing or background does not become a
 ### Test sequence
 
 - Tap once and expect one complete roll.
+- Hold through two possible roll durations and expect one roll in total.
