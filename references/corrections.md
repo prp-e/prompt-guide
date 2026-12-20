@@ -16,3 +16,5 @@ The speaker asks for detailed blueprints, changes their mind and says they just 
 > Keep the current street layout and place a plain car-sized block next to the bridge.
 > Show the road and block together from above so I can judge the clearance.
 > Tell me what you already changed before undoing any earlier work.
+
+The useful correction names what survives the change of mind.
