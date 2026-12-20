@@ -41,3 +41,4 @@ A faster run that removed shadows fails a requirement to preserve visual quality
 
 > Aim to reduce the time from Play to usable movement to one tenth of the current time.
 > Record five comparable runs before and after on the same device with the same map and graphics settings.
+> Show the individual times, median, speed ratio and anything that changed visually.
