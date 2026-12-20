@@ -32,3 +32,7 @@ Specify which details to ignore so that clothing or background does not become a
 > A new press of Shift should trigger one roll in the current movement direction.
 > Holding Shift should not trigger another roll.
 > Restore normal movement after recovery and keep the existing character design.
+
+### Test sequence
+
+- Tap once and expect one complete roll.
