@@ -36,3 +36,4 @@ One worker would take ten minutes if the tasks are performed consecutively.
 Two simultaneous reviewers would finish the longer branch in six minutes under ideal conditions.
 Adding two minutes for coordination gives eight minutes of elapsed time.
 A shorter wait can still use more total computation.
+If the helper budget is unknown, propose a bounded trial and avoid changing persistent settings.
