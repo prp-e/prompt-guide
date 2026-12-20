@@ -55,3 +55,4 @@ A picture can prove that a bridge exists while leaving its walkability unknown.
 A developer who memorized the route can prove traversal while leaving wayfinding unknown.
 
 > Build a rough playable map with a house, a tower and two distinct crossings.
+> Start me at the house and let me walk to the tower by one route and return by the other.
