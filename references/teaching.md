@@ -10,3 +10,4 @@ For a longer course, reuse the same project so each lesson changes only one deci
 2. Have them retract one part of a spoken request while keeping the main goal intact.
 3. Ask them to sketch the start, middle and end of an interaction and identify the input that triggers it.
 4. Give them two review jobs and ask whether either one needs the other to finish first.
+5. Ask them to choose one visible improvement and one behavior that must stay unchanged.
