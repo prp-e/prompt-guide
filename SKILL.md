@@ -23,3 +23,4 @@ Preserve filenames, quoted interface labels, commands and exact error messages w
 If the user is new, explain each necessary technical word once through an action they can see.
 Accept fragments, speech, mixed languages and corrections without making the learner reformat them.
 Use information already supplied before asking for anything else.
+When a missing choice changes the project substantially, ask the most useful question in everyday language and offer concrete alternatives.
