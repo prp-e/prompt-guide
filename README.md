@@ -33,3 +33,5 @@ If you use macOS or Linux and have Git installed, run these commands in a termin
 mkdir -p "$HOME/.agents/skills"
 git clone https://github.com/prp-e/prompt-guide.git "$HOME/.agents/skills/prompt-guide"
 ```
+
+Choose one installation method to avoid duplicate entries.
