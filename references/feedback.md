@@ -26,3 +26,7 @@ For a map, time the interval from pressing Play until the character responds to 
 Distinguish a first visit from a repeat visit where files may already be available.
 Keep device, map, quality settings and starting conditions consistent.
 Report individual readings along with the middle value so unusual delays remain visible.
+
+### Worked arithmetic
+
+The sample baseline times in seconds are 3.8, 3.9, 4, 4.2 and 9.
