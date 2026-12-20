@@ -23,3 +23,4 @@ Have the learner write the prompt and choose a success criterion before revealin
 ### Sample solution
 
 > Turn only the existing sign toward the tower exit so players see its front when leaving.
+> Keep the words, colors, routes and movement speed unchanged.
