@@ -67,3 +67,4 @@ This observation gives the assistant a useful clue about when the problem happen
 ## Choose how much help you want
 
 - `$prompt-guide` Give me only a prompt for a timer that pauses when I click it.
+- `$prompt-guide` Teach me how to turn my rough game idea into a first playable test.
