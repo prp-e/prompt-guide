@@ -21,3 +21,7 @@ Use timestamps only if the user provided them or identify them as an example.
 
 If only images are supported, number the frames and annotate which way the edge moved between them.
 A static mockup is still useful for specifying the destination.
+
+## Example — a roll triggered by a key
+
+A motion reference describes the path while the control instruction defines when it occurs.
