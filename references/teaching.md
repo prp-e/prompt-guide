@@ -41,3 +41,5 @@ Give four points for each complete item, two for a partial item and zero for a m
 - The reference gives an identifiable location or moment.
 - A different person could repeat the test and know what counts as success.
 - The conclusion separates what was observed from what remains uncertain.
+
+Explain the most important missing detail and invite one revision before assigning a score again.
