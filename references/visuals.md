@@ -25,3 +25,4 @@ A static mockup is still useful for specifying the destination.
 ## Example — a roll triggered by a key
 
 A motion reference describes the path while the control instruction defines when it occurs.
+Identify the starting stance, the lowest shoulder position and the return to standing.
