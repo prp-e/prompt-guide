@@ -12,3 +12,9 @@ Prompt Guide is a skill, which means it gives your assistant a reusable way to c
 
 You can try the [first project](references/first-project.md) in any coding chat by copying its reading-list example.
 You can also install the skill in Codex to get help with your own idea.
+
+## Install in Codex
+
+### Without a terminal
+
+Open a Codex conversation and send the following request.
