@@ -24,3 +24,7 @@ Open a Codex conversation and send the following request.
 Start a new conversation and type `$prompt-guide` to select the skill.
 
 If it does not appear, restart Codex and check the [official skills documentation](https://learn.chatgpt.com/docs/build-skills).
+
+### With Git
+
+If you use macOS or Linux and have Git installed, run these commands in a terminal.
