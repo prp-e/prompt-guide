@@ -30,3 +30,4 @@ Offer a technical term after the observable distinction makes sense.
 ### Reusable translator
 
 > Rewrite my description in plain language before suggesting a technical term.
+> Give two plausible interpretations and one visible difference that would distinguish them.
