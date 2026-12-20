@@ -6,3 +6,4 @@ Start with the last point where the learner saw the expected behavior.
 Capture the initial state, the smallest repeatable action, the actual outcome and the expected outcome.
 Ask for the exact visible error when it would change the diagnosis.
 If the learner cannot locate a technical log, start with what the screen shows.
+Use a harmless test item and avoid asking for passwords, tokens or personal records.
