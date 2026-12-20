@@ -31,3 +31,4 @@ On a tie the stake comes back, leaving 100 and a net change of zero.
 These examples exclude special payouts, splits and doubled stakes.
 
 > Reproduce an ordinary win, a loss and a tie from separate starting balances of 100 play chips with a stake of 10.
+> Compare each final balance with the net change shown to the player.
