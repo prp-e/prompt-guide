@@ -19,3 +19,4 @@ If parallel execution is unavailable, perform the reviews in sequence and disclo
 ## Example — two reviewers and one map
 
 > For this session, interpret “swarm” as a request for up to two independent reviews when supported and authorized.
+> Give both reviewers the same saved version of the map.
