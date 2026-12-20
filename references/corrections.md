@@ -4,3 +4,4 @@
 
 Separate each part of a voice note into an active request, a withdrawn request, a postponed idea or an unresolved choice.
 Give an explicit correction priority over the earlier phrase it replaces while preserving unrelated requirements.
+Distinguish stopping future work from undoing completed changes.
