@@ -29,3 +29,4 @@ Explain that sharing and recommendations belong to later rounds because they dep
 > Ignore an empty title and tell me what to type.
 > Keep the list after I refresh in this browser.
 > Leave accounts, recommendations and sharing for a later round.
+> Tell me how to open the result and which checks you ran.
