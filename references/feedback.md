@@ -21,3 +21,4 @@ When feedback conflicts, report the tradeoff and propose a narrow next compariso
 ## Stretch targets
 
 A tenfold target can motivate exploration without providing evidence that the result is ten times faster.
+Specify the same starting event and finish event in both versions.
