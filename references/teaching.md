@@ -43,3 +43,7 @@ Give four points for each complete item, two for a partial item and zero for a m
 - The conclusion separates what was observed from what remains uncertain.
 
 Explain the most important missing detail and invite one revision before assigning a score again.
+
+## Transfer beyond games
+
+For a digital library, replace the trip with finding one known title and trying one missing title.
