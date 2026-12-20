@@ -8,3 +8,4 @@ For a longer course, reuse the same project so each lesson changes only one deci
 
 1. Ask the learner to replace “make a great map” with a trip a player can complete.
 2. Have them retract one part of a spoken request while keeping the main goal intact.
+3. Ask them to sketch the start, middle and end of an interaction and identify the input that triggers it.
