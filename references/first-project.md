@@ -51,3 +51,4 @@ Storage in one browser does not promise syncing across devices.
 ## Another walkthrough — the island
 
 The original lesson follows a player leaving a house, crossing a bridge and returning without directions.
+A picture can prove that a bridge exists while leaving its walkability unknown.
