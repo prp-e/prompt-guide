@@ -18,3 +18,5 @@ Use timestamps only if the user provided them or identify them as an example.
 > Keep its width, final position and total opening time unchanged.
 > Make the panel approach the final edge without passing it.
 > Open it, close it and open it again to check that the second run starts cleanly.
+
+If only images are supported, number the frames and annotate which way the edge moved between them.
