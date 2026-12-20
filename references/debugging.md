@@ -52,3 +52,4 @@ Do not treat a casual request to “do the Git thing” as permission to discard
 ## Handoff for a non-programmer
 
 Report what changed in terms of visible behavior.
+Give the exact starting screen, action and expected result of the shortest useful test.
