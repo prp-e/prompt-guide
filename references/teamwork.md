@@ -45,3 +45,5 @@ A request for maximum effort becomes more useful when translated into a quality 
 > Leave movement speed and bridge positions unchanged.
 > Rotate the existing sign toward the tower exit and capture that view before and after the change.
 > Report whether the reverse approach became harder to read.
+
+Include the version identifier when one exists and avoid inventing one when it does not.
