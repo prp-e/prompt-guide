@@ -4,3 +4,4 @@
 
 Turn a reaction into a request by naming the version, what to keep, the moment of failure and the desired difference.
 If the learner likes nothing about a result, keep a constraint from the original brief instead of forcing praise.
+Ask for alternatives only while there is a real choice to make.
