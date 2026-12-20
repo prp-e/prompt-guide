@@ -3,3 +3,7 @@
 **Turn a rough idea into a coding prompt you can actually test.**
 
 You can start with something as simple as “I want a website that remembers my favorite songs” and leave with a first request, a way to try it and a next step if it breaks.
+
+## Start here if you have never written code
+
+Vibe coding is building software by explaining what you want to an AI assistant, trying the result and asking for changes.
