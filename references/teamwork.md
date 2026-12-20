@@ -34,3 +34,4 @@ Test the route separately from the sign before choosing which part to change.
 Suppose route review takes six minutes and sign review takes four minutes.
 One worker would take ten minutes if the tasks are performed consecutively.
 Two simultaneous reviewers would finish the longer branch in six minutes under ideal conditions.
+Adding two minutes for coordination gives eight minutes of elapsed time.
