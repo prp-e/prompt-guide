@@ -7,3 +7,7 @@ Give an explicit correction priority over the earlier phrase it replaces while p
 Distinguish stopping future work from undoing completed changes.
 When the user says to forget the last part and the boundary matters, quote the short ambiguous fragment and ask which part should go.
 If several assistants are involved, name the recipient and the moment it should act.
+
+## Example — the car that only needs to show scale
+
+The speaker asks for detailed blueprints, changes their mind and says they just need to know whether the road is wide enough.
