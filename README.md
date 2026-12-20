@@ -63,3 +63,7 @@ The skill itself needs no extra packages or API keys.
 > $prompt-guide My song appeared after saving but vanished when I refreshed the page.
 
 This observation gives the assistant a useful clue about when the problem happens.
+
+## Choose how much help you want
+
+- `$prompt-guide` Give me only a prompt for a timer that pauses when I click it.
