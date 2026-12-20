@@ -12,3 +12,4 @@ Never invent observations about unseen frames.
 
 A still image of the final resting position will hide an overshoot.
 Ask for the instant before opening, the farthest point of travel and the final position.
+Use timestamps only if the user provided them or identify them as an example.
