@@ -47,3 +47,7 @@ Storage in one browser does not promise syncing across devices.
 > Add a way to mark one book as finished without deleting it.
 > Keep my existing titles and preserve the finished state after refresh.
 > Add two different titles, finish the second one and verify that the first stays unfinished.
+
+## Another walkthrough — the island
+
+The original lesson follows a player leaving a house, crossing a bridge and returning without directions.
