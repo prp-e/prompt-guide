@@ -37,3 +37,4 @@ These examples exclude special payouts, splits and doubled stakes.
 > Show expected and observed values separately and identify any hand you could not reproduce.
 
 A matching balance does not prove that the calculation of profit is correct.
+Check the recorded change and the displayed message independently.
