@@ -11,3 +11,4 @@ Never invent observations about unseen frames.
 ## Example — a sliding panel
 
 A still image of the final resting position will hide an overshoot.
+Ask for the instant before opening, the farthest point of travel and the final position.
