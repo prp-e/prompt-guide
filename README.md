@@ -36,3 +36,9 @@ git clone https://github.com/prp-e/prompt-guide.git "$HOME/.agents/skills/prompt
 
 Choose one installation method to avoid duplicate entries.
 The skill itself needs no extra packages or API keys.
+
+## Your first conversation
+
+**You**
+
+> $prompt-guide I have never coded and want a page where I can save my favorite songs.
