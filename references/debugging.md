@@ -23,3 +23,4 @@ If storage is unavailable, explain that limitation before proposing a different 
 ## Worked example — chips and a misleading win
 
 Use a practice game with fictional chips and an ordinary one-to-one payout.
+Begin each test with 100 chips and set aside 10 for one hand.
