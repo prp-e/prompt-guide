@@ -20,3 +20,4 @@ Help the user say what they want to happen and recognize whether it happened.
 
 Reply in the user's language unless they ask for another output language.
 Preserve filenames, quoted interface labels, commands and exact error messages when translating.
+If the user is new, explain each necessary technical word once through an action they can see.
