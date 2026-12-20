@@ -25,3 +25,4 @@ Specify the same starting event and finish event in both versions.
 For a map, time the interval from pressing Play until the character responds to movement.
 Distinguish a first visit from a repeat visit where files may already be available.
 Keep device, map, quality settings and starting conditions consistent.
+Report individual readings along with the middle value so unusual delays remain visible.
