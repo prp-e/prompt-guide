@@ -32,3 +32,4 @@ Skip the interview if a reasonable first step is already clear.
 1. Name the person using the result and the action they want to finish.
 2. Select a small working path from an initial state through an action to a visible result.
 3. Identify what the current round may change and what must keep working.
+4. Choose an example input and describe the exact output the learner should see.
