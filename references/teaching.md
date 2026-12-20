@@ -25,3 +25,5 @@ Have the learner write the prompt and choose a success criterion before revealin
 > Turn only the existing sign toward the tower exit so players see its front when leaving.
 > Keep the words, colors, routes and movement speed unchanged.
 > Capture the view from the exit and check the reverse approach too.
+
+One possible explanation is that the sign faces away from the player.
