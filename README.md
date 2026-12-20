@@ -20,3 +20,5 @@ You can also install the skill in Codex to get help with your own idea.
 Open a Codex conversation and send the following request.
 
 > Use `$skill-installer` to install the skill at the root of https://github.com/prp-e/prompt-guide under the name `prompt-guide`.
+
+Start a new conversation and type `$prompt-guide` to select the skill.
