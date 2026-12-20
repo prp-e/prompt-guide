@@ -7,3 +7,4 @@ You can start with something as simple as “I want a website that remembers my 
 ## Start here if you have never written code
 
 Vibe coding is building software by explaining what you want to an AI assistant, trying the result and asking for changes.
+A prompt is just the message you send.
