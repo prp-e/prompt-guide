@@ -15,3 +15,4 @@ If they struggle to answer, offer a choice drawn from their idea, such as saving
 For an existing project, ask the receiving assistant to inspect the relevant screen and preserve existing behavior before choosing a new framework.
 For a first experiment without a project, suggest a disposable local preview using invented data.
 If the user is in a chat that only returns text, ask for a self-contained HTML file and explain how to open it.
+If they already have a project preview, give steps for that preview rather than adding a second setup path.
