@@ -21,3 +21,4 @@ If they already have a project preview, give steps for that preview rather than 
 
 A beginner wants an app that remembers books, lets friends vote and recommends what to read.
 The smallest useful question is whether they can record and retrieve a title.
+Explain that sharing and recommendations belong to later rounds because they depend on having a list to work with.
