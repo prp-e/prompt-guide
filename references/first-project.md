@@ -59,3 +59,5 @@ A developer who memorized the route can prove traversal while leaving wayfinding
 > Use clear landmarks and postpone detailed buildings and combat.
 > Test both crossings in both directions and record where movement stops unexpectedly.
 > Give a first-time player only the destination and note where they ask for help.
+
+If a fresh player is unavailable, mark navigation by a newcomer as untested.
