@@ -32,3 +32,7 @@ Changing orientation alone helps distinguish the two explanations.
 For practice, define success as two unaided returns in three attempts by new players under comparable conditions.
 If two players return and a third struggles to read the words, the exercise passes its chosen threshold while readability remains unresolved.
 Three observations are too few to establish that every player will succeed.
+
+## Feedback out of twenty
+
+Give four points for each complete item, two for a partial item and zero for a missing item.
