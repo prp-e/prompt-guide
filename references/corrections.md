@@ -18,3 +18,7 @@ The speaker asks for detailed blueprints, changes their mind and says they just 
 > Tell me what you already changed before undoing any earlier work.
 
 The useful correction names what survives the change of mind.
+
+## Translate a feeling into a choice
+
+When someone says a screen feels heavy, first find out whether they mean slow response or crowded appearance.
