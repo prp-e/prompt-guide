@@ -31,3 +31,4 @@ Report individual readings along with the middle value so unusual delays remain 
 
 The sample baseline times in seconds are 3.8, 3.9, 4, 4.2 and 9.
 The revised times are 1.8, 1.9, 2, 2.1 and 2.2.
+Each group is already sorted, so the third reading gives its median.
