@@ -30,3 +30,4 @@ One possible explanation is that the sign faces away from the player.
 Another is that the words are too small to read.
 Changing orientation alone helps distinguish the two explanations.
 For practice, define success as two unaided returns in three attempts by new players under comparable conditions.
+If two players return and a third struggles to read the words, the exercise passes its chosen threshold while readability remains unresolved.
