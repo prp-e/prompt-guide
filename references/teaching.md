@@ -28,3 +28,4 @@ Have the learner write the prompt and choose a success criterion before revealin
 
 One possible explanation is that the sign faces away from the player.
 Another is that the words are too small to read.
+Changing orientation alone helps distinguish the two explanations.
