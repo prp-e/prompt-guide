@@ -11,3 +11,4 @@ A prompt is just the message you send.
 Prompt Guide is a skill, which means it gives your assistant a reusable way to coach you.
 
 You can try the [first project](references/first-project.md) in any coding chat by copying its reading-list example.
+You can also install the skill in Codex to get help with your own idea.
