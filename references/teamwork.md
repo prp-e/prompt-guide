@@ -6,3 +6,7 @@ A coordinator gives out jobs and checks that the pieces fit together.
 A subagent is a separate helper responsible for a smaller part of the task.
 Parallel work means two helpers can make progress at the same time.
 A request to write a prompt about helpers is separate from permission to start them.
+
+## Choose a workflow
+
+Use one worker when the next decision depends on the previous result or the task is too small to justify coordination.
