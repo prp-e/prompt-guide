@@ -19,3 +19,7 @@ Use a harmless test item and avoid asking for passwords, tokens or personal reco
 If the saved record exists but the row is missing, investigate how the display is rebuilt.
 If the record was never stored, investigate the save step.
 If storage is unavailable, explain that limitation before proposing a different storage system.
+
+## Worked example — chips and a misleading win
+
+Use a practice game with fictional chips and an ordinary one-to-one payout.
