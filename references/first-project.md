@@ -39,3 +39,4 @@ Explain that sharing and recommendations belong to later rounds because they dep
 4. Press Add again with an empty field and check that the list stays unchanged.
 
 If the title disappears, report that it appeared before refresh and disappeared afterward.
+A title that never appeared needs a different investigation from one that vanished after refresh.
