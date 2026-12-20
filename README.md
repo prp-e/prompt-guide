@@ -70,3 +70,4 @@ This observation gives the assistant a useful clue about when the problem happen
 - `$prompt-guide` Teach me how to turn my rough game idea into a first playable test.
 - `$prompt-guide` Review my request to make the screen feel less crowded.
 - `$prompt-guide` Help me explain a bug using three screenshots.
+- `$prompt-guide` Decide whether splitting this task between assistants will save time.
