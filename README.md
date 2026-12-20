@@ -85,3 +85,4 @@ This observation gives the assistant a useful clue about when the problem happen
 2. [Spoken corrections](references/corrections.md) explains how to change your mind without losing the useful parts.
 3. [Visual references](references/visuals.md) shows how to describe movement, sound and the timing of a bug.
 4. [Teamwork](references/teamwork.md) explains when several assistants help and when one is faster.
+5. [Feedback](references/feedback.md) turns subjective reactions and ambitious goals into fair comparisons.
