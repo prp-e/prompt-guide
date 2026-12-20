@@ -6,3 +6,4 @@ Separate each part of a voice note into an active request, a withdrawn request, 
 Give an explicit correction priority over the earlier phrase it replaces while preserving unrelated requirements.
 Distinguish stopping future work from undoing completed changes.
 When the user says to forget the last part and the boundary matters, quote the short ambiguous fragment and ask which part should go.
+If several assistants are involved, name the recipient and the moment it should act.
