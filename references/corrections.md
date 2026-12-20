@@ -13,3 +13,4 @@ If several assistants are involved, name the recipient and the moment it should 
 The speaker asks for detailed blueprints, changes their mind and says they just need to know whether the road is wide enough.
 
 > Stop collecting blueprints and leave paint choices for later.
+> Keep the current street layout and place a plain car-sized block next to the bridge.
