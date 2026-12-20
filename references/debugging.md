@@ -24,3 +24,4 @@ If storage is unavailable, explain that limitation before proposing a different 
 
 Use a practice game with fictional chips and an ordinary one-to-one payout.
 Begin each test with 100 chips and set aside 10 for one hand.
+The balance immediately after setting the stake aside is 90.
