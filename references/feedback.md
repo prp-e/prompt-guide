@@ -7,3 +7,4 @@ If the learner likes nothing about a result, keep a constraint from the original
 Ask for alternatives only while there is a real choice to make.
 
 > Keep the opening beat of version B and the volume of the original.
+> The last note covers the spoken word when the timer reaches zero.
