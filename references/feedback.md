@@ -9,3 +9,7 @@ Ask for alternatives only while there is a real choice to make.
 > Keep the opening beat of version B and the volume of the original.
 > The last note covers the spoken word when the timer reaches zero.
 > Try a shorter ending and play it with the narration so I can hear both.
+
+## Compare without changing the question
+
+Choose a main outcome and a property that must survive the change.
