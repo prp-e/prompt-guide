@@ -45,3 +45,4 @@ A regression check repeats something that worked before to see whether a new cha
 If a change made things worse, stop adding features and identify the last working version.
 Explain Git as a tool that records named checkpoints of files and GitHub as a place where a project can be hosted.
 Saving a checkpoint locally and publishing it are separate actions.
+Before suggesting a rollback, distinguish the assistant's edits from unrelated work the user wants to keep.
