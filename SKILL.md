@@ -60,3 +60,7 @@ Keep reported observations, proposed tests and hypothetical examples distinct.
 - Read [Feedback](references/feedback.md) for creative comparisons, speed claims or a vague quality target.
 - Read [Debugging](references/debugging.md) for broken features, misleading totals, recovery or a final handoff.
 - Read [Teaching](references/teaching.md) for guided practice, a complete workshop or assessment.
+
+## Check the answer
+
+Imagine a literal assistant following the draft and stopping at the first plausible success.
