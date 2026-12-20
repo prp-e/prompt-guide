@@ -11,3 +11,4 @@ Use a harmless test item and avoid asking for passwords, tokens or personal reco
 ### A message a beginner can send
 
 > I opened the list, added Pears and saw one new row.
+> After I refreshed the same page the row disappeared.
