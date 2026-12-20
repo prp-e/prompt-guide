@@ -13,3 +13,4 @@ Explain only the terms needed for the next action.
 If the user says they have no idea where to begin, ask what they would click first if the finished product were already open.
 If they struggle to answer, offer a choice drawn from their idea, such as saving a recipe or finding one already saved.
 For an existing project, ask the receiving assistant to inspect the relevant screen and preserve existing behavior before choosing a new framework.
+For a first experiment without a project, suggest a disposable local preview using invented data.
