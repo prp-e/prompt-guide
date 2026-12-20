@@ -88,3 +88,7 @@ This observation gives the assistant a useful clue about when the problem happen
 5. [Feedback](references/feedback.md) turns subjective reactions and ambitious goals into fair comparisons.
 6. [Debugging](references/debugging.md) follows a mistake from the visible symptom to a repeatable check.
 7. [Teaching workshop](references/teaching.md) includes a final project, a sample solution and a twenty-point assessment.
+
+## What to expect
+
+A request for a prompt produces text you can inspect before using it.
