@@ -38,3 +38,7 @@ Adding two minutes for coordination gives eight minutes of elapsed time.
 A shorter wait can still use more total computation.
 If the helper budget is unknown, propose a bounded trial and avoid changing persistent settings.
 A request for maximum effort becomes more useful when translated into a quality target and a stopping point.
+
+## Handoff after a change of assistant
+
+> Continue from the tested version where both bridges work and only the return sign is hard to read.
