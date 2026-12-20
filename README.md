@@ -42,3 +42,7 @@ The skill itself needs no extra packages or API keys.
 **You**
 
 > $prompt-guide I have never coded and want a page where I can save my favorite songs.
+
+**A possible prompt to paste into your coding assistant**
+
+> Make a page I can open in my browser to save song titles.
