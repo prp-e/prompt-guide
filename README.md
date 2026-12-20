@@ -99,3 +99,4 @@ Use invented examples while learning and remove private information from screens
 
 This skill adapts the Persian textbook **از ایده تا اجرا** by **دکتر دوریان گلیچ** into a practical coaching workflow.
 The book grew out of [Matthew Berman’s analysis of xQc’s experiments](https://www.youtube.com/watch?v=I_DQY3v5Hfo).
+The scenarios and practice numbers here are teaching examples.
