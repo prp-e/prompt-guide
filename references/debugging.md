@@ -43,3 +43,4 @@ A regression check repeats something that worked before to see whether a new cha
 ## Recover without losing work
 
 If a change made things worse, stop adding features and identify the last working version.
+Explain Git as a tool that records named checkpoints of files and GitHub as a place where a project can be hosted.
