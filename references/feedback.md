@@ -14,3 +14,4 @@ Ask for alternatives only while there is a real choice to make.
 
 Choose a main outcome and a property that must survive the change.
 For a timer soundtrack the main outcome might be whether the last ten seconds feel urgent.
+The protected property might be whether a listener can still hear each spoken instruction.
