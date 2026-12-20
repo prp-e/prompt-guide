@@ -55,3 +55,4 @@ Keep reported observations, proposed tests and hypothetical examples distinct.
 
 - Read [First project](references/first-project.md) for a blank page, a first coding session or an oversized idea.
 - Read [Spoken corrections](references/corrections.md) for conflicting instructions, fuzzy design words or Persian examples.
+- Read [Visual references](references/visuals.md) for screenshots, motion, audio or an interface that feels wrong.
