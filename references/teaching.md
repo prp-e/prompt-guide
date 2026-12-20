@@ -12,3 +12,7 @@ For a longer course, reuse the same project so each lesson changes only one deci
 4. Give them two review jobs and ask whether either one needs the other to finish first.
 5. Ask them to choose one visible improvement and one behavior that must stay unchanged.
 6. Have them try the normal path, an unusual input and a repeat action before accepting the result.
+
+## Final project — find the way home
+
+A player reaches the tower but gets confused on the way back.
