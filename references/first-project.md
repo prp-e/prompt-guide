@@ -45,3 +45,4 @@ Storage in one browser does not promise syncing across devices.
 ### Follow-up after a successful run
 
 > Add a way to mark one book as finished without deleting it.
+> Keep my existing titles and preserve the finished state after refresh.
