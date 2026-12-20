@@ -37,3 +37,4 @@ Skip the interview if a reasonable first step is already clear.
 6. Ask for the lightest convincing evidence, such as a replay, a before-and-after value or steps the learner can repeat.
 
 Keep the user's full goal visible when proposing a smaller first round.
+If they explicitly requested a complete deliverable, use milestones to organize the work without dropping any requirements.
