@@ -10,3 +10,4 @@ A request to write a prompt about helpers is separate from permission to start t
 ## Choose a workflow
 
 Use one worker when the next decision depends on the previous result or the task is too small to justify coordination.
+For independent reviews, give both reviewers the same unchanged version and a different question.
