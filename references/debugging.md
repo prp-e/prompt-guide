@@ -18,3 +18,4 @@ Use a harmless test item and avoid asking for passwords, tokens or personal reco
 
 If the saved record exists but the row is missing, investigate how the display is rebuilt.
 If the record was never stored, investigate the save step.
+If storage is unavailable, explain that limitation before proposing a different storage system.
