@@ -28,3 +28,4 @@ The balance immediately after setting the stake aside is 90.
 On an ordinary win the game returns 20 including the original stake, leaving 110 and a net gain of 10.
 On a loss the balance stays at 90 and the net loss is 10.
 On a tie the stake comes back, leaving 100 and a net change of zero.
+These examples exclude special payouts, splits and doubled stakes.
