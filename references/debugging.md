@@ -17,3 +17,4 @@ Use a harmless test item and avoid asking for passwords, tokens or personal reco
 > After the fix, refresh twice and confirm there is exactly one copy.
 
 If the saved record exists but the row is missing, investigate how the display is rebuilt.
+If the record was never stored, investigate the save step.
