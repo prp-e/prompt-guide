@@ -50,3 +50,7 @@ For prompt-only requests, omit the teaching notes.
 For reviews, connect the suggested change to a concrete failure it prevents.
 When the tool cannot run the project, say which checks remain manual and give expected observations.
 Keep reported observations, proposed tests and hypothetical examples distinct.
+
+## Load only the relevant lesson
+
+- Read [First project](references/first-project.md) for a blank page, a first coding session or an oversized idea.
