@@ -71,3 +71,4 @@ This observation gives the assistant a useful clue about when the problem happen
 - `$prompt-guide` Review my request to make the screen feel less crowded.
 - `$prompt-guide` Help me explain a bug using three screenshots.
 - `$prompt-guide` Decide whether splitting this task between assistants will save time.
+- `$prompt-guide` Write a prompt and then implement it in the current project.
