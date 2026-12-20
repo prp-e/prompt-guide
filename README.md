@@ -48,3 +48,4 @@ The skill itself needs no extra packages or API keys.
 > Make a page I can open in my browser to save song titles.
 > Give me a title box, a Save button and a list.
 > When I save Night Walk, show it once and clear the box.
+> Keep the list when I refresh the page in this browser.
