@@ -38,3 +38,4 @@ These examples exclude special payouts, splits and doubled stakes.
 
 A matching balance does not prove that the calculation of profit is correct.
 Check the recorded change and the displayed message independently.
+A regression check repeats something that worked before to see whether a new change broke it.
