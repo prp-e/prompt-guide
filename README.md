@@ -46,3 +46,4 @@ The skill itself needs no extra packages or API keys.
 **A possible prompt to paste into your coding assistant**
 
 > Make a page I can open in my browser to save song titles.
+> Give me a title box, a Save button and a list.
