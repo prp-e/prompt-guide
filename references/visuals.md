@@ -39,3 +39,7 @@ Specify which details to ignore so that clothing or background does not become a
 - Hold through two possible roll durations and expect one roll in total.
 - Release and press again after recovery and expect a second roll.
 - Walk immediately afterward and verify that the character responds.
+
+## Example — an impact sound
+
+Record the event that the sound accompanies and the event that follows it.
