@@ -45,3 +45,7 @@ Offer a technical term after the observable distinction makes sense.
 > محل توقف هر دو نسخه را روی یک تصویر مشخص کن.
 
 اگر هنوز معلوم نیست منظور کاربر چیست، بپرسید «کندی را همان اول حرکت حس می‌کنید یا وقتی می‌خواهید بایستید؟»
+
+## Preserve meaning across tools
+
+A nickname used in one conversation may have no meaning in a new assistant.
