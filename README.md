@@ -35,3 +35,4 @@ git clone https://github.com/prp-e/prompt-guide.git "$HOME/.agents/skills/prompt
 ```
 
 Choose one installation method to avoid duplicate entries.
+The skill itself needs no extra packages or API keys.
