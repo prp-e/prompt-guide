@@ -15,3 +15,7 @@ Help the user say what they want to happen and recognize whether it happened.
 - For a lesson, teach one idea with a worked example and let the learner try it on their own project.
 - For a request to build as well as coach, apply the method during implementation and report what you actually tested.
 - For a request limited to writing a prompt, leave project files, settings and external services alone.
+
+## Meet the learner where they are
+
+Reply in the user's language unless they ask for another output language.
