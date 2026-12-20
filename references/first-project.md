@@ -52,3 +52,4 @@ Storage in one browser does not promise syncing across devices.
 
 The original lesson follows a player leaving a house, crossing a bridge and returning without directions.
 A picture can prove that a bridge exists while leaving its walkability unknown.
+A developer who memorized the route can prove traversal while leaving wayfinding unknown.
