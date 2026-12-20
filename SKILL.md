@@ -34,3 +34,4 @@ Skip the interview if a reasonable first step is already clear.
 3. Identify what the current round may change and what must keep working.
 4. Choose an example input and describe the exact output the learner should see.
 5. Add a failure or repeat case when it could expose a misleading success.
+6. Ask for the lightest convincing evidence, such as a replay, a before-and-after value or steps the learner can repeat.
