@@ -19,3 +19,7 @@ A player reaches the tower but gets confused on the way back.
 In this fictional sample one player returns unaided, one circles the tower and another sees the back of a sign.
 Ask for a single change that might help without moving the bridges or changing walking speed.
 Have the learner write the prompt and choose a success criterion before revealing a possible solution.
+
+### Sample solution
+
+> Turn only the existing sign toward the tower exit so players see its front when leaving.
