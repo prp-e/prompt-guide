@@ -24,3 +24,5 @@ If parallel execution is unavailable, perform the reviews in sequence and disclo
 > Ask each reviewer for a location, a way to repeat the issue and a visible observation.
 > Keep both reviews read-only and have one coordinator combine duplicates.
 > Stop after the combined report so I can choose the next change.
+
+The two reports may describe one obstacle from different perspectives.
