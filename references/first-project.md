@@ -5,3 +5,4 @@
 Vibe coding means describing software in everyday language, letting a coding assistant make a version and trying it yourself to decide what should change.
 A prompt is the message you give that assistant.
 An agent is an assistant that can take actions through available tools, such as editing a file or opening a preview.
+A preview is a working view where you can click things before sharing the project.
