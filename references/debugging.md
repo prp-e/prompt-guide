@@ -12,3 +12,4 @@ Use a harmless test item and avoid asking for passwords, tokens or personal reco
 
 > I opened the list, added Pears and saw one new row.
 > After I refreshed the same page the row disappeared.
+> Check whether the app saved the item and whether it reads saved items when it opens.
