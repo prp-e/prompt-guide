@@ -93,3 +93,4 @@ This observation gives the assistant a useful clue about when the problem happen
 
 A request for a prompt produces text you can inspect before using it.
 If you also ask the assistant to build something, its ability to edit files and run tests depends on the tools available in that session.
+Use invented examples while learning and remove private information from screenshots before sharing them.
