@@ -7,3 +7,4 @@ For a longer course, reuse the same project so each lesson changes only one deci
 ## Six short lessons
 
 1. Ask the learner to replace “make a great map” with a trip a player can complete.
+2. Have them retract one part of a spoken request while keeping the main goal intact.
