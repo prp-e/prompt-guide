@@ -47,3 +47,4 @@ Explain the most important missing detail and invite one revision before assigni
 ## Transfer beyond games
 
 For a digital library, replace the trip with finding one known title and trying one missing title.
+For a checkout exercise, replace the chip balance with the amount paid and compare it with the savings shown on a fictional receipt.
